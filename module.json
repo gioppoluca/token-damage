@@ -1,11 +1,11 @@
 {
   "id": "token-damage",
   "title": "Token Damage",
-  "description": "Shows current damage next to tokens. D&D5e. V12+V13.",
+  "description": "Shows current damage next to tokens. D&D5e. V12+V13+V14.",
   "version": "#{VERSION}#",
   "compatibility": {
     "minimum": "12",
-    "verified": "13"
+    "verified": "14"
   },
   "authors": [
     {
@@ -14,9 +14,6 @@
       "discord": "gioppoluca",
       "flags": {}
     }
-  ],
-  "systems": [
-    "dnd5e"
   ],
   "esmodules": [
     "scripts/token-damage.js"
@@ -37,6 +34,12 @@
     }
   ],
   "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system"
+      }
+    ],
     "requires": [
       {
         "id": "lib-wrapper",

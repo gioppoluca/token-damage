@@ -1,5 +1,5 @@
 // token-damage.js v1.1.0
-// Foundry VTT V12/V13. Requires libWrapper. D&D5e system.
+// Foundry VTT V12/V13/V14. Requires libWrapper. D&D5e system (incl. 6.x).
 // Shows damage near tokens with Bar 2 visibility and configurable offsets/font size.
 
 const MODULE_ID = "token-damage";
